@@ -6377,6 +6377,40 @@
         });
       }
 
+      // === Cloudinary Free Unsigned Media Storage (Zero-Card) ===
+      const PT_CLOUDINARY_CLOUD_NAME = 't2234wov';
+      const PT_CLOUDINARY_UPLOAD_PRESET = 'primetech_unsigned';
+
+      function ptDataUrlToBlob(dataUrl) {
+        const parts = dataUrl.split(',');
+        const mimeMatch = (parts[0] || '').match(/:(.*?);/);
+        const mime = mimeMatch ? mimeMatch[1] : 'image/webp';
+        const bstr = atob(parts[1] || '');
+        const u8arr = new Uint8Array(bstr.length);
+        for (let i = 0; i < bstr.length; i++) u8arr[i] = bstr.charCodeAt(i);
+        return new Blob([u8arr], { type: mime });
+      }
+
+      async function ptUploadToCloudinary(dataUrlOrFile) {
+        if (!PT_CLOUDINARY_CLOUD_NAME || !PT_CLOUDINARY_UPLOAD_PRESET) return null;
+        try {
+          const form = new FormData();
+          if (typeof dataUrlOrFile === 'string' && dataUrlOrFile.startsWith('data:')) {
+            form.append('file', ptDataUrlToBlob(dataUrlOrFile), 'student-photo.webp');
+          } else {
+            form.append('file', dataUrlOrFile);
+          }
+          form.append('upload_preset', PT_CLOUDINARY_UPLOAD_PRESET);
+          const endpoint = `https://api.cloudinary.com/v1_1/${encodeURIComponent(PT_CLOUDINARY_CLOUD_NAME)}/image/upload`;
+          const res = await fetch(endpoint, { method: 'POST', body: form });
+          if (!res.ok) return null;
+          const json = await res.json();
+          return (json && json.secure_url) ? json.secure_url : null;
+        } catch (err) {
+          return null;
+        }
+      }
+
       let currentTab = 'registry';
       let viewHistory = [];
 
@@ -8957,8 +8991,18 @@
 
       document.getElementById('field-photo').addEventListener('change', async (e) => {
         if (!e.target.files[0]) return;
-        tempPhotoData = await compressImageFile(e.target.files[0], 420, 0.84, { webpTargetKb: 14 });
-        document.getElementById('form-photo-preview').src = tempPhotoData;
+        const compressedDataUrl = await compressImageFile(e.target.files[0], 420, 0.84, { webpTargetKb: 14 });
+        tempPhotoData = compressedDataUrl;
+        document.getElementById('form-photo-preview').src = compressedDataUrl;
+        if (typeof showToast === 'function') showToast('Uploading photo to Cloudinary...');
+        const cloudUrl = await ptUploadToCloudinary(compressedDataUrl);
+        if (cloudUrl) {
+          tempPhotoData = cloudUrl;
+          document.getElementById('form-photo-preview').src = cloudUrl;
+          if (typeof showToast === 'function') showToast('Photo saved to Cloudinary!');
+        } else {
+          if (typeof showToast === 'function') showToast('Offline/fallback: Photo compressed locally (WebP)');
+        }
       });
 
       document.getElementById('field-cert-pdf').addEventListener('change', (e) => {
