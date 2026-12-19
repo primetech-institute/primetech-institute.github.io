@@ -977,6 +977,11 @@
     .pt-lux-option.is-selected .pt-lux-option-check {
       opacity: 1;
     }
+    [contenteditable][data-placeholder]:empty:before {
+      content: attr(data-placeholder);
+      color: #94a3b8;
+      pointer-events: none;
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -4222,34 +4227,18 @@
               <text x="224" y="96" font-family="Cinzel, Georgia, serif" font-size="25" font-weight="800" fill="#0B1F3A" letter-spacing="2.8">PRIME TECH</text>
               <text id="id-svg-subtitle" x="224" y="119" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700" fill="#7C5B18" letter-spacing="2">TECHNICAL INSTITUTE • OFFICIAL STAFF ID</text>
 
-              <!-- Pro-Premium 4-Sided Ornate Role Emblem -->
+              <!-- Sleek Executive Heraldic Ribbon Emblem -->
               <g id="id-svg-tier-emblem">
-                <!-- Outer Royal Double Frame -->
-                <rect x="600" y="73" width="236" height="48" rx="12" fill="none" stroke="#B48A34" stroke-width="1.4" />
-                <rect x="596" y="69" width="244" height="56" rx="14" fill="none" stroke="#0B1F3A" stroke-width="0.9" stroke-opacity="0.4" />
-                <!-- 4 Ornate Corner Brackets -->
-                <path d="M594,81 L594,69 L608,69" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
-                <path d="M842,81 L842,69 L828,69" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
-                <path d="M594,113 L594,125 L608,125" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
-                <path d="M842,113 L842,125 L828,125" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
-                <!-- Top & Bottom Center Crest Diamonds -->
-                <polygon points="718,63 724,69 718,75 712,69" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
-                <polygon points="718,119 724,125 718,131 712,125" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
-                <!-- Left & Right Wing Diamonds -->
-                <polygon points="590,97 596,91 602,97 596,103" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
-                <polygon points="846,97 840,91 834,97 840,103" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
-                <!-- Main Metallic Badge -->
-                <rect id="id-svg-tier-pill" x="606" y="78" width="224" height="38" rx="9" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.5" />
-                <!-- Inner Hairline Border + 4 Corner Jewels -->
-                <rect x="611" y="83" width="214" height="28" rx="6" fill="none" stroke="#0B1F3A" stroke-width="0.9" stroke-opacity="0.42" />
-                <circle cx="617" cy="89" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
-                <circle cx="819" cy="89" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
-                <circle cx="617" cy="105" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
-                <circle cx="819" cy="105" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
-                <!-- Crisp Side Accent Bars -->
-                <line x1="622" y1="97" x2="630" y2="97" stroke="#0B1F3A" stroke-width="1.3" stroke-opacity="0.55" />
-                <line x1="806" y1="97" x2="814" y2="97" stroke="#0B1F3A" stroke-width="1.3" stroke-opacity="0.55" />
-                <text id="id-svg-tier-text" x="718" y="101.5" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="12" font-weight="800" fill="#071226" letter-spacing="1.7">HONORABLE OWNER</text>
+                <!-- Soft Drop Accent Shadow -->
+                <polygon points="604,97 620,76 816,76 832,97 816,118 620,118" fill="#071226" fill-opacity="0.14" transform="translate(0, 2)" />
+                <!-- Main Chamfered Royal Ribbon -->
+                <polygon id="id-svg-tier-pill" points="604,97 620,76 816,76 832,97 816,118 620,118" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.6" stroke-linejoin="round" />
+                <!-- Clean Inner Contoured Bevel Line -->
+                <polygon points="611,97 624,81 812,81 825,97 812,113 624,113" fill="none" stroke="#0B1F3A" stroke-width="0.9" stroke-opacity="0.45" stroke-linejoin="round" />
+                <!-- Delicate Side Diamond Accents -->
+                <polygon points="622,97 627,92.5 632,97 627,101.5" fill="#0B1F3A" fill-opacity="0.65" />
+                <polygon points="804,97 809,92.5 814,97 809,101.5" fill="#0B1F3A" fill-opacity="0.65" />
+                <text id="id-svg-tier-text" x="718" y="101.5" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="11.5" font-weight="800" fill="#071226" letter-spacing="1.6">HONORABLE OWNER</text>
               </g>
 
               <line x1="146" y1="142" x2="834" y2="142" stroke="#B48A34" stroke-width="1.4" stroke-opacity="0.7" />
@@ -4309,12 +4298,12 @@
 
               <rect x="712" y="382" width="184" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#B48A34" stroke-width="1.6" />
               <image id="id-svg-owner-sig" x="724" y="386" width="160" height="46" preserveAspectRatio="xMidYMid meet" href="" style="display:none" />
-              <g id="id-svg-owner-sig-shehan" transform="translate(727.45, 389.72) scale(0.17031)" style="display:inline">
+              <g id="id-svg-owner-sig-shehan" transform="translate(748.14, 399.69) scale(0.12428)" style="display:inline">
               <path d="M227,19 L217,156 L220,221 L227,226 L239,215 L264,158 L283,139 L290,144 L302,198 L313,211 L335,214 L360,196 L374,216 L392,224 L416,224 L451,209 L468,193 L470,220 L479,226 L484,224 L516,158 L536,139 L545,148 L552,194 L565,211 L589,214 L607,202 L612,215 L628,226 L651,219 L673,195 L691,221 L712,221 L737,201 L738,221 L751,224 L776,161 L793,141 L802,148 L810,192 L826,211 L847,211 L856,206 L884,171 L880,162 L871,162 L846,195 L833,197 L824,184 L819,148 L811,130 L803,125 L785,127 L770,140 L758,161 L759,125 L748,122 L742,131 L740,164 L727,186 L708,205 L700,207 L692,198 L689,176 L694,150 L685,146 L678,150 L658,190 L641,207 L631,209 L624,203 L624,184 L639,158 L668,139 L699,136 L702,131 L699,125 L670,122 L640,135 L625,148 L607,179 L589,197 L579,200 L569,189 L556,132 L548,125 L535,123 L513,135 L488,176 L487,120 L496,20 L492,15 L483,15 L475,56 L470,167 L436,200 L419,207 L398,209 L382,202 L374,187 L375,181 L405,179 L429,161 L434,148 L432,133 L419,122 L399,122 L381,132 L367,148 L357,174 L335,197 L326,198 L319,193 L307,138 L290,123 L275,125 L260,137 L236,178 L234,114 L242,18 L231,15Z M415,138 L415,139 L417,141 L417,145 L415,147 L415,150 L412,153 L412,154 L411,155 L410,155 L410,156 L409,157 L408,157 L407,158 L407,159 L406,160 L404,160 L404,161 L403,162 L399,162 L396,165 L392,165 L390,167 L378,167 L377,166 L377,165 L379,163 L379,160 L380,159 L381,159 L382,158 L382,157 L384,155 L384,153 L396,141 L397,141 L399,139 L401,139 L402,138 L403,138 L405,136 L413,136Z M165,22 L162,22 L160,20 L154,20 L150,17 L140,17 L136,15 L105,17 L99,20 L85,22 L81,25 L71,27 L69,30 L61,32 L59,35 L56,35 L51,40 L46,42 L35,52 L25,65 L25,69 L22,73 L22,91 L25,95 L25,99 L28,101 L30,106 L46,119 L53,121 L55,124 L64,126 L67,129 L79,131 L83,134 L88,134 L90,136 L96,136 L99,139 L114,141 L117,144 L123,144 L125,146 L130,146 L134,149 L139,149 L155,156 L159,156 L161,159 L168,161 L180,173 L180,177 L182,180 L182,186 L180,189 L180,193 L177,195 L177,198 L167,211 L156,220 L134,232 L131,232 L128,235 L126,234 L123,237 L117,237 L113,240 L107,240 L104,242 L95,242 L88,245 L66,245 L58,242 L51,242 L48,239 L46,240 L34,231 L31,221 L27,215 L19,215 L15,220 L15,228 L17,230 L17,233 L20,238 L35,251 L38,251 L41,254 L45,254 L46,256 L52,256 L56,259 L70,260 L99,259 L104,256 L113,256 L115,254 L120,254 L124,251 L134,249 L137,246 L141,246 L148,241 L156,238 L160,234 L163,234 L169,228 L174,226 L187,213 L187,211 L194,202 L194,197 L197,194 L198,186 L197,173 L192,163 L176,147 L161,140 L158,140 L154,137 L150,137 L149,135 L143,135 L139,132 L127,130 L123,127 L116,127 L114,125 L107,125 L103,122 L89,120 L86,117 L81,117 L79,115 L75,115 L72,112 L67,112 L66,110 L63,110 L47,100 L39,91 L39,87 L37,85 L39,74 L50,59 L69,46 L77,44 L86,39 L90,39 L93,36 L98,37 L102,34 L112,34 L124,31 L151,34 L160,39 L163,39 L173,49 L180,51 L184,49 L187,44 L184,36 L171,25 L168,25Z" fill="#0B2454" fill-rule="evenodd" />
             </g>
               <text id="id-svg-owner-sig-fallback" x="804" y="424" text-anchor="middle" font-family="Great Vibes, cursive" font-size="28" fill="#0B1F3A" style="display:none">Director</text>
               <line x1="728" y1="439" x2="880" y2="439" stroke="#0B1F3A" stroke-width="1.1" />
-              <text id="id-svg-right-sig-label" x="804" y="456" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="800" fill="#0B1F3A" letter-spacing="0.8">OWNER / AUTHORITY</text>
+              <text id="id-svg-right-sig-label" x="804" y="456" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="800" fill="#0B1F3A" letter-spacing="1.1">AUTHORITY</text>
 
               <!-- 7. Bottom Honorable Tribute Ribbon & Executive Footer (Clear of Corner Ornaments) -->
               <rect x="148" y="484" width="684" height="26" rx="6" fill="#FEF3C7" fill-opacity="0.6" stroke="#B48A34" stroke-width="0.8" />
@@ -4361,6 +4350,15 @@
           <div>
             <label class="block font-bold text-slate-700 mb-1">Issue Date &amp; Validity</label>
             <input id="id-input-dates" type="text" value="Issued: 09 Dec 2026 • Active" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          </div>
+          <div class="pt-3 mt-2 border-t border-slate-100 space-y-2">
+            <div class="flex items-center justify-between">
+              <label class="font-bold text-slate-800">Paste Authority Signature</label>
+              <button id="btn-reset-id-paste-sig" type="button" class="text-[11px] font-bold text-rose-600 hover:text-rose-700 cursor-pointer">Reset to Shehan</button>
+            </div>
+            <div id="id-paste-sig-box" contenteditable="true" data-placeholder="Paste image, SVG or styled calligraphy text here (Ctrl+V)..."
+              class="min-h-[54px] max-h-[84px] overflow-auto px-3 py-2 rounded-xl border-2 border-dashed border-amber-300 bg-amber-50/40 text-xs text-slate-700 focus:outline-none focus:ring-2 focus:ring-amber-400"></div>
+            <p id="id-paste-sig-status" class="text-[10.5px] text-slate-500">Default: Vector <strong>Shehan</strong> signature. Paste any signature here to replace it on ID Cards.</p>
           </div>
         </div>
       </aside>
@@ -4867,8 +4865,13 @@
             <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 text-xs font-bold flex items-center justify-center">3</span>
             CEO Signature
           </span>
+          <label class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 cursor-pointer select-none">
+            <span>Show</span>
+            <input id="chk-show-ceo" type="checkbox" checked class="w-4 h-4 rounded accent-blue-700" />
+          </label>
         </div>
 
+        <div id="ceo-controls-wrap">
         <!-- Mode Tabs -->
         <div class="grid grid-cols-5 gap-1 bg-slate-100 p-1 rounded-xl mb-3">
           <button type="button" data-sig-mode="director" class="sig-tab py-1.5 px-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition bg-white text-blue-700 shadow-sm cursor-pointer">CEO</button>
@@ -4933,6 +4936,23 @@
             <span id="label-sig-size" class="text-slate-700">100%</span>
           </div>
           <input id="range-sig-size" type="range" min="60" max="150" value="100" class="w-full accent-blue-700 cursor-pointer" />
+        </div>
+        </div>
+        <!-- Paste Signature (Calligraphy / Image / SVG) for CEO or Director -->
+        <div class="mt-3 pt-3 border-t border-slate-200 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <label class="text-xs font-bold text-slate-800">Paste Signature (Keep Theme)</label>
+            <select id="cert-paste-sig-target" class="px-2 py-1 rounded-lg border border-slate-300 bg-slate-50 text-[11px] font-bold text-slate-700">
+              <option value="ceo">Apply to CEO</option>
+              <option value="director">Apply to Director</option>
+            </select>
+          </div>
+          <div id="cert-paste-sig-box" contenteditable="true" data-placeholder="Paste signature image, SVG, or styled calligraphy text here (Ctrl+V)..."
+            class="min-h-[52px] max-h-[84px] overflow-auto px-3 py-2 rounded-xl border-2 border-dashed border-blue-300 bg-blue-50/30 text-xs text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500"></div>
+          <div class="flex items-center justify-between gap-2">
+            <span id="cert-paste-sig-status" class="text-[10.5px] text-slate-500">Preserves copied calligraphy style, font &amp; color.</span>
+            <button id="btn-clear-cert-paste-sig" type="button" class="text-[11px] font-bold text-slate-600 hover:text-rose-600 cursor-pointer">Clear</button>
+          </div>
         </div>
         <div class="mt-3 pt-3 border-t border-slate-200 space-y-2.5">
           <label class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 cursor-pointer select-none">
@@ -5617,7 +5637,7 @@
       }
 
       /* __HOSTED_CONFIG_START__ */
-      const DEFAULT_CLOUD_CONFIG = {"baseUrl":"https://primetech-institute.github.io/","sbUrl":"https://kqptlnmpntzuiwrbtmhj.supabase.co","sbKey":"sb_publishable_HKYK8Oh2ZeFc2FJLxPUCMA_cJZcTM3P","showFeePublic":false,"requireLock":true,"adminTriggerCode":"verify.admin.com","adminPassHash":"ptkdf2$12000$579eb5eb9b65a2c0b747778cd9b80ae2$e75468132bf536d47320d657f0139613f8b5732c9d05a39be39fc15a7ec08178","adminGmail":"","ownerId":"PT-SHEHAN-01","ownerName":"Md. Shehan Khan","ownerDesignation":"Founder & Managing Director","ownerAddress":"Gazipur, Dhaka","ownerPhoto":"","ownerSignature":"","ownerIdCardImg":"","ownerIdCardPdf":"","ownerCardNonce":"OWNER-SEAL","ownerRemoved":false,"allowAdminsRemoveOwner":false,"subAdmins":[],"formerAdmins":[],"lastAdminSeq":0,"usedAdminIds":[],"usedAdminSerials":[],"welcomeDismissedMap":{},"correctionFee":500,"bkashNumber":"01700-000000","nagadNumber":"01800-000000","rocketNumber":"01900-000000","customAccounts":[],"recordedClasses":[],"driveSlots":[],"promoAds":[{"id":"PROMO-DEFAULT-1","title":"Prime Tech Technical Institute — Industrial Automation & Technical Training","badge":"Prime Tech Showcase","youtubeUrl":"https://www.youtube.com/watch?v=M7lc1UVf-VE","youtubeId":"M7lc1UVf-VE","active":true,"createdAt":1796997085589}],"ghRepo":"primetech-institute/primetech-institute.github.io","ghBranch":"main","ghPath":"index.html","ownerTokenVault":"__pt_ov1:c055da5081838895:4224c7eaa80aea07dbe4b1b65b414a51:dIitgj89EL6FwMPajmdZ5DNKzMbFqO17FS1zSE+3Y39vRq05DvS1kAqLCxetobujeDjN7oKTAfYGIna4eefkdA87FcR/TNt7Vbki1uz/FlzsdmaPbgio7CUUVyQQbGTfCaV/vztEkCnRmqUxQzKrPstfGQLkD3DUU7LtmF/Lhi/5rxMAUDw5+rpr70FHBHLnTuf/N4g7U99A1wL9tLxmXj9wpvSsF5MHlcQfSeaDGXkdzBHVcEMFiwjVN2Ju916OfSVIvefRaPSvq5MmKRU6mNZoQm7888PjK7gaBT+GMtzHOpFXT911icpbHZy5LwSmXXkJmLVztf7cCAWHZg=="};
+      const DEFAULT_CLOUD_CONFIG = {"baseUrl":"https://primetech-institute.github.io/","sbUrl":"https://kqptlnmpntzuiwrbtmhj.supabase.co","sbKey":"sb_publishable_HKYK8Oh2ZeFc2FJLxPUCMA_cJZcTM3P","showFeePublic":false,"requireLock":true,"adminTriggerCode":"verify.admin.com","adminPassHash":"ptkdf2$12000$579eb5eb9b65a2c0b747778cd9b80ae2$e75468132bf536d47320d657f0139613f8b5732c9d05a39be39fc15a7ec08178","adminGmail":"","ownerId":"PT-SHEHAN-01","ownerName":"Md. Shehan Khan","ownerDesignation":"Founder & Managing Director","ownerAddress":"Gazipur, Dhaka","ownerPhoto":"","ownerSignature":"","ownerIdCardImg":"","ownerIdCardPdf":"","ownerCardNonce":"OWNER-SEAL","ownerRemoved":false,"allowAdminsRemoveOwner":false,"subAdmins":[],"formerAdmins":[],"lastAdminSeq":0,"usedAdminIds":[],"usedAdminSerials":[],"welcomeDismissedMap":{},"correctionFee":500,"bkashNumber":"01700-000000","nagadNumber":"01800-000000","rocketNumber":"01900-000000","customAccounts":[],"recordedClasses":[],"driveSlots":[],"promoAds":[{"id":"PROMO-DEFAULT-1","title":"Prime Tech Technical Institute — Industrial Automation & Technical Training","badge":"Prime Tech Showcase","youtubeUrl":"https://www.youtube.com/watch?v=M7lc1UVf-VE","youtubeId":"M7lc1UVf-VE","active":true,"createdAt":1796997085589}],"ghRepo":"primetech-institute/primetech-institute.github.io","ghBranch":"main","ghPath":"index.html","ownerTokenVault":"__pt_ov1:1e24de0e40c05af4:be1f38837d1c1bebc990d265ee241ecb:XiCDD6pQPqWCzBrhVqbFKR/uMkAyQdKVfA7mYoFgi/C1msqvh8p1cfVNfQfxoDx+wrrgzxSLFxAhWOPDu80ianMbL25njVF9cARWyywHq7/vHvmA4Fg3v5Tjbdo5qeDp+CZyUiatFrj+YLZWMC5M1WM0IUcr5xhj1FB9wCCpF18VHQ0nxobDV/xJkUcwg4/NI4wOzMjfwKXvHSEEltKgwmkDrrZK06tdOHNOiNOAY+5JlnYIBzA1phpP6syGi/6sk5lXdmDaGQT/GzlKy2eCWtpVT2JF37paIjtzpBW0lNxIxYVPwehp/PUGXh0hEFMclCBpRJ25KQ0VdPwkUw=="};
       /* __HOSTED_CONFIG_END__ */
       let settings = Object.assign({}, DEFAULT_CLOUD_CONFIG);
 
@@ -6288,8 +6308,8 @@
       const DEFAULT_SITE_CONTENT = {"about":{"who":"Prime Tech is a specialized technical training institute dedicated to practical electrical engineering, industrial automation, and modern engineering software skills.","work":"We deliver hands-on training in PLC programming, VFD & motor control, AutoCAD electrical design, substation engineering, and real-world project assessments with QR-verified certification.","goal":"Our mission is to bridge the gap between academic theory and industrial practice, empowering students to build job-ready technical careers."},"courses":[{"id":"crs_1","title":"Industrial Automation & PLC Programming","topics":["PLC Ladder Logic & Wiring","VFD (Variable Frequency Drive) Control","HMI & SCADA Interfacing","Motor Control & Relay Logic","Industrial Sensor Integration"],"pdfs":[{"title":"Automation & PLC Module Syllabus","pdf":null}]},{"id":"crs_2","title":"Electrical Installation & Substation Design","topics":["Single & Three-Phase Wiring","Substation Layout & Switchgear","Transformer & Busbar Protection","AutoCAD Electrical Drawing","Power Factor & Load Calculation"],"pdfs":[{"title":"Electrical & Substation Module Syllabus","pdf":null}]}]};
       /* __ENCRYPTED_VAULT_END__ */
       /* __FULL_BACKUP_START__ */
-      window.__PRIMETECH_FULL_BACKUP__ = "__pt_v2:3d7f7470bd5fcccd:fe4ba1975b77376608c2c41453fe681f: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";
-      window.__PT_ACTIVE_RELEASE_TS__ = 1797701749770;
+      window.__PRIMETECH_FULL_BACKUP__ = "__pt_v2:e9ac6d9bb748e38b:361ce38fc53590a779aeab175193a0b4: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";
+      window.__PT_ACTIVE_RELEASE_TS__ = 1797702600513;
       /* __FULL_BACKUP_END__ */
 
       const SITE_CONTENT_KEY = 'primetech_site_content_v1';
@@ -7497,9 +7517,16 @@
         const dirSigEl = q('id-svg-owner-sig');
         const dirSigFallback = q('id-svg-owner-sig-fallback');
         const dirSigShehan = q('id-svg-owner-sig-shehan');
-        if (dirSigEl) { dirSigEl.setAttribute('href', ''); dirSigEl.style.display = 'none'; }
-        if (dirSigFallback) dirSigFallback.style.display = 'none';
-        if (dirSigShehan) dirSigShehan.style.display = 'inline';
+        const pastedAuthSigStu = (typeof ptGetPastedAuthoritySig === 'function') ? ptGetPastedAuthoritySig() : '';
+        if (pastedAuthSigStu) {
+          if (dirSigEl) { dirSigEl.setAttribute('href', pastedAuthSigStu); dirSigEl.style.display = 'inline'; }
+          if (dirSigShehan) dirSigShehan.style.display = 'none';
+          if (dirSigFallback) dirSigFallback.style.display = 'none';
+        } else {
+          if (dirSigEl) { dirSigEl.setAttribute('href', ''); dirSigEl.style.display = 'none'; }
+          if (dirSigFallback) dirSigFallback.style.display = 'none';
+          if (dirSigShehan) dirSigShehan.style.display = 'inline';
+        }
         setTxt('id-svg-right-sig-label', 'DIRECTOR SIGNATURE');
 
         // Student Verification QR Code
@@ -13438,20 +13465,36 @@
         const effectiveOwnerSig = settings.ownerSignature || certUploadedSig || '';
 
         const ownerPhotoGroup = document.getElementById('id-svg-photo-group');
-        if (ownerPhotoGroup) ownerPhotoGroup.removeAttribute('transform');
         const ownerLeftSigGroup = document.getElementById('id-svg-left-sig-group');
-        if (ownerLeftSigGroup) ownerLeftSigGroup.style.display = 'inline';
+        if (isOwnerCard) {
+          if (ownerLeftSigGroup) ownerLeftSigGroup.style.display = 'none';
+          if (ownerPhotoGroup) ownerPhotoGroup.setAttribute('transform', 'translate(0, 58)');
+        } else {
+          if (ownerLeftSigGroup) ownerLeftSigGroup.style.display = 'inline';
+          if (ownerPhotoGroup) ownerPhotoGroup.removeAttribute('transform');
+        }
         const photoEl = document.getElementById('id-svg-photo');
         if (photoEl) photoEl.setAttribute('href', idStudioState.photo || makeAvatarSvg(idStudioState.name || 'Admin'));
         const sigEl = document.getElementById('id-svg-admin-sig');
-        if (sigEl) { sigEl.setAttribute('href', isOwnerCard ? (effectiveOwnerSig || idStudioState.signature || '') : (idStudioState.signature || '')); sigEl.style.display = 'inline'; }
-        setTxt('id-svg-left-sig-label', isOwnerCard ? 'OWNER SIGNATURE' : 'ADMIN SIGNATURE');
+        if (sigEl) {
+          sigEl.setAttribute('href', isOwnerCard ? '' : (idStudioState.signature || ''));
+          sigEl.style.display = isOwnerCard ? 'none' : 'inline';
+        }
+        if (!isOwnerCard) setTxt('id-svg-left-sig-label', 'ADMIN SIGNATURE');
+        setTxt('id-svg-right-sig-label', 'AUTHORITY');
         const ownerSigEl = document.getElementById('id-svg-owner-sig');
         const ownerSigFallback = document.getElementById('id-svg-owner-sig-fallback');
         const ownerSigShehan = document.getElementById('id-svg-owner-sig-shehan');
-        if (ownerSigEl) { ownerSigEl.setAttribute('href', ''); ownerSigEl.style.display = 'none'; }
-        if (ownerSigFallback) ownerSigFallback.style.display = 'none';
-        if (ownerSigShehan) ownerSigShehan.style.display = 'inline';
+        const pastedAuthSig = (typeof ptGetPastedAuthoritySig === 'function') ? ptGetPastedAuthoritySig() : '';
+        if (pastedAuthSig) {
+          if (ownerSigEl) { ownerSigEl.setAttribute('href', pastedAuthSig); ownerSigEl.style.display = 'inline'; }
+          if (ownerSigShehan) ownerSigShehan.style.display = 'none';
+          if (ownerSigFallback) ownerSigFallback.style.display = 'none';
+        } else {
+          if (ownerSigEl) { ownerSigEl.setAttribute('href', ''); ownerSigEl.style.display = 'none'; }
+          if (ownerSigFallback) ownerSigFallback.style.display = 'none';
+          if (ownerSigShehan) ownerSigShehan.style.display = 'inline';
+        }
 
         const qrGroup = document.getElementById('id-svg-qr-group');
         if (qrGroup) {
@@ -16953,6 +16996,8 @@ function doGet(e) {
       const svgDirUpload = document.getElementById('svg-dir-upload');
       const svgDirTitle = document.getElementById('svg-dir-title');
       const chkShowDirector = document.getElementById('chk-show-director');
+      const chkShowCeo = document.getElementById('chk-show-ceo');
+      const ceoControlsWrap = document.getElementById('ceo-controls-wrap');
       const dirControlsWrap = document.getElementById('dir-controls-wrap');
       const inputDirTitle = document.getElementById('input-dir-title');
       const inputDirFile = document.getElementById('input-dir-file');
@@ -17032,6 +17077,7 @@ function doGet(e) {
         certId: 'PT-2026-001',
         showQr: true,
         customQrDataUrl: null,
+        showCeo: true,
         showDirector: true,
         dirTitle: 'Director',
         dirUploadDataUrl: null
@@ -17202,6 +17248,7 @@ function doGet(e) {
 
       function updateSignatureSvg() {
         const s = state.sigScale / 100;
+        const showCeo = state.showCeo !== false;
         const ceoCenter = state.showDirector ? 435 : 578;
         const ceoLineHalf = state.showDirector ? 92 : 105;
 
@@ -17209,10 +17256,21 @@ function doGet(e) {
         svgSigLine.setAttribute('x2', String(ceoCenter + ceoLineHalf));
         svgSigTitle.setAttribute('x', String(ceoCenter));
 
-        svgSigDirector.setAttribute('visibility', state.sigMode === 'director' ? 'visible' : 'hidden');
-        svgSigShehan.setAttribute('visibility', state.sigMode === 'shehan' ? 'visible' : 'hidden');
-        svgSigDrawn.setAttribute('visibility', state.sigMode === 'draw' ? 'visible' : 'hidden');
-        svgSigUpload.setAttribute('visibility', state.sigMode === 'upload' && state.uploadedSigDataUrl ? 'visible' : 'hidden');
+        if (!showCeo) {
+          svgSigLine.setAttribute('visibility', 'hidden');
+          svgSigTitle.setAttribute('visibility', 'hidden');
+          svgSigDirector.setAttribute('visibility', 'hidden');
+          svgSigShehan.setAttribute('visibility', 'hidden');
+          svgSigDrawn.setAttribute('visibility', 'hidden');
+          svgSigUpload.setAttribute('visibility', 'hidden');
+        } else {
+          svgSigLine.setAttribute('visibility', 'visible');
+          svgSigTitle.setAttribute('visibility', 'visible');
+          svgSigDirector.setAttribute('visibility', state.sigMode === 'director' ? 'visible' : 'hidden');
+          svgSigShehan.setAttribute('visibility', state.sigMode === 'shehan' ? 'visible' : 'hidden');
+          svgSigDrawn.setAttribute('visibility', state.sigMode === 'draw' ? 'visible' : 'hidden');
+          svgSigUpload.setAttribute('visibility', state.sigMode === 'upload' && state.uploadedSigDataUrl ? 'visible' : 'hidden');
+        }
 
         if (state.sigMode === 'director') {
           const w = 185 * 0.95 * s;
@@ -17527,7 +17585,14 @@ function doGet(e) {
         state.sigTitle = inputSigTitle.value;
         renderCertificate();
       });
-      chkShowDirector.addEventListener('change', () => {
+      if (chkShowCeo) {
+        chkShowCeo.addEventListener('change', () => {
+          state.showCeo = chkShowCeo.checked;
+          if (ceoControlsWrap) ceoControlsWrap.classList.toggle('hidden', !state.showCeo);
+          renderCertificate();
+        });
+      }
+            chkShowDirector.addEventListener('change', () => {
         state.showDirector = chkShowDirector.checked;
         dirControlsWrap.classList.toggle('hidden', !state.showDirector);
         renderCertificate();
@@ -18273,5 +18338,174 @@ function doGet(e) {
       </div>
     </div>
   </div>
+
+  <script>
+    // === Universal Paste Signature Engine (Preserves exact pasted Image, SVG, or Calligraphy/Theme) ===
+    (function() {
+      const PT_ID_AUTH_SIG_KEY = 'primetech_id_authority_pasted_sig_v1';
+      window.ptGetPastedAuthoritySig = function() {
+        try { return localStorage.getItem(PT_ID_AUTH_SIG_KEY) || ''; } catch (e) { return ''; }
+      };
+
+      function styledTextToDataUrl(text, styleObj) {
+        const clean = String(text || '').trim();
+        if (!clean) return '';
+        const fontFamily = (styleObj && styleObj.fontFamily) ? styleObj.fontFamily : "'Great Vibes', 'Playfair Display', Georgia, cursive";
+        const color = (styleObj && styleObj.color) ? styleObj.color : '#0B2454';
+        const fontStyle = (styleObj && styleObj.fontStyle) ? styleObj.fontStyle : 'normal';
+        const fontWeight = (styleObj && styleObj.fontWeight) ? styleObj.fontWeight : '400';
+        const letterSpacing = (styleObj && styleObj.letterSpacing && styleObj.letterSpacing !== 'normal') ? styleObj.letterSpacing : '0px';
+        const canvas = document.createElement('canvas');
+        canvas.width = 640;
+        canvas.height = 190;
+        const ctx = canvas.getContext('2d');
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let size = 104;
+        const setFont = (sz) => { ctx.font = `${fontStyle} ${fontWeight} ${sz}px ${fontFamily}`; };
+        setFont(size);
+        while (ctx.measureText(clean).width > 560 && size > 28) {
+          size -= 4;
+          setFont(size);
+        }
+        ctx.fillStyle = color;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        if (ctx.letterSpacing !== undefined) ctx.letterSpacing = letterSpacing;
+        ctx.fillText(clean, canvas.width / 2, canvas.height / 2 + 4);
+        return canvas.toDataURL('image/png');
+      }
+
+      function readPastePayload(ev, boxEl, cb) {
+        const cd = ev.clipboardData || window.clipboardData;
+        if (!cd) return;
+        const items = cd.items || [];
+        for (let i = 0; i < items.length; i++) {
+          if (items[i].type && items[i].type.indexOf('image/') === 0) {
+            ev.preventDefault();
+            const file = items[i].getAsFile();
+            if (file) {
+              const reader = new FileReader();
+              reader.onload = () => cb(reader.result, 'Image signature pasted');
+              reader.readAsDataURL(file);
+              return;
+            }
+          }
+        }
+        const plain = (cd.getData('text/plain') || '').trim();
+        if (plain.startsWith('<svg') && plain.includes('</svg>')) {
+          ev.preventDefault();
+          cb('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(plain), 'Vector SVG signature pasted');
+          return;
+        }
+        const html = cd.getData('text/html') || '';
+        if (html) {
+          setTimeout(() => {
+            const firstStyled = boxEl.querySelector('*') || boxEl;
+            const cs = window.getComputedStyle(firstStyled);
+            const txt = (boxEl.innerText || plain || '').trim();
+            if (!txt) return;
+            const imgEl = boxEl.querySelector('img');
+            if (imgEl && imgEl.src && imgEl.src.startsWith('data:')) {
+              cb(imgEl.src, 'Image signature pasted');
+              return;
+            }
+            const url = styledTextToDataUrl(txt, {
+              fontFamily: cs.fontFamily,
+              color: (cs.color && cs.color !== 'rgb(255, 255, 255)') ? cs.color : '#0B2454',
+              fontStyle: cs.fontStyle,
+              fontWeight: cs.fontWeight,
+              letterSpacing: cs.letterSpacing
+            });
+            cb(url, `Styled signature pasted (${txt.slice(0, 20)})`);
+          }, 30);
+          return;
+        }
+        if (plain) {
+          setTimeout(() => {
+            const url = styledTextToDataUrl(plain, {
+              fontFamily: "'Great Vibes', 'Playfair Display', Georgia, cursive",
+              color: '#0B2454',
+              fontStyle: 'normal',
+              fontWeight: '400'
+            });
+            cb(url, `Signature pasted (${plain.slice(0, 20)})`);
+          }, 30);
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        const idBox = document.getElementById('id-paste-sig-box');
+        const idStatus = document.getElementById('id-paste-sig-status');
+        const idReset = document.getElementById('btn-reset-id-paste-sig');
+        if (idBox) {
+          const existing = window.ptGetPastedAuthoritySig();
+          if (existing && idStatus) idStatus.innerHTML = 'Custom pasted signature is <strong>active</strong> on ID Cards.';
+          idBox.addEventListener('paste', (ev) => {
+            readPastePayload(ev, idBox, (dataUrl, msg) => {
+              if (!dataUrl) return;
+              try { localStorage.setItem(PT_ID_AUTH_SIG_KEY, dataUrl); } catch (e) {}
+              if (idStatus) idStatus.innerHTML = `<span class="text-emerald-700 font-bold">${msg}</span> — applied to ID Cards!`;
+              if (typeof renderAdminIdCardSvg === 'function') renderAdminIdCardSvg();
+              if (typeof showToast === 'function') showToast('Authority signature updated from paste!');
+            });
+          });
+        }
+        if (idReset) {
+          idReset.addEventListener('click', () => {
+            try { localStorage.removeItem(PT_ID_AUTH_SIG_KEY); } catch (e) {}
+            if (idBox) idBox.innerHTML = '';
+            if (idStatus) idStatus.innerHTML = 'Default: Vector <strong>Shehan</strong> signature active.';
+            if (typeof renderAdminIdCardSvg === 'function') renderAdminIdCardSvg();
+            if (typeof showToast === 'function') showToast('Reset to built-in Shehan signature');
+          });
+        }
+
+        const certBox = document.getElementById('cert-paste-sig-box');
+        const certTarget = document.getElementById('cert-paste-sig-target');
+        const certStatus = document.getElementById('cert-paste-sig-status');
+        const certClear = document.getElementById('btn-clear-cert-paste-sig');
+        if (certBox) {
+          certBox.addEventListener('paste', (ev) => {
+            readPastePayload(ev, certBox, (dataUrl, msg) => {
+              if (!dataUrl) return;
+              const tgt = (certTarget && certTarget.value === 'director') ? 'director' : 'ceo';
+              if (tgt === 'director') {
+                if (typeof state !== 'undefined') {
+                  state.dirUploadDataUrl = dataUrl;
+                  state.showDirector = true;
+                  const chkD = document.getElementById('chk-show-director');
+                  if (chkD) chkD.checked = true;
+                  const btnR = document.getElementById('btn-reset-dir-sig');
+                  if (btnR) btnR.classList.remove('hidden');
+                  const wrapD = document.getElementById('dir-controls-wrap');
+                  if (wrapD) wrapD.classList.remove('hidden');
+                }
+                if (certStatus) certStatus.innerHTML = `<span class="text-emerald-700 font-bold">${msg}</span> → applied to Director!`;
+              } else {
+                if (typeof state !== 'undefined') {
+                  state.uploadedSigDataUrl = dataUrl;
+                  state.sigMode = 'upload';
+                  state.showCeo = true;
+                  const chkC = document.getElementById('chk-show-ceo');
+                  if (chkC) chkC.checked = true;
+                  const wrapC = document.getElementById('ceo-controls-wrap');
+                  if (wrapC) wrapC.classList.remove('hidden');
+                }
+                if (certStatus) certStatus.innerHTML = `<span class="text-emerald-700 font-bold">${msg}</span> → applied to CEO!`;
+              }
+              if (typeof renderCertificate === 'function') renderCertificate();
+              if (typeof showToast === 'function') showToast(`Pasted signature applied to ${tgt === 'director' ? 'Director' : 'CEO'}!`);
+            });
+          });
+        }
+        if (certClear) {
+          certClear.addEventListener('click', () => {
+            if (certBox) certBox.innerHTML = '';
+            if (certStatus) certStatus.textContent = 'Preserves copied calligraphy style, font & color.';
+          });
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
