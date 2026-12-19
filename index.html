@@ -508,10 +508,61 @@
     .canvas-checker { background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 16px 16px; }
     @media print {
       @page { size: landscape; margin: 0; }
+      html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        width: 100% !important;
+        height: 100% !important;
+        overflow: hidden !important;
+      }
       body * { visibility: hidden !important; }
       #print-area, #print-area * { visibility: visible !important; }
-      #print-area { position: fixed !important; inset: 0 !important; margin: 0 !important; padding: 0 !important; display: flex !important; align-items: center !important; justify-content: center !important; background: white !important; }
-      #cert-svg { width: 100vw !important; height: auto !important; max-height: 100vh !important; }
+      #print-area [visibility="hidden"],
+      #print-area [style*="visibility: hidden"],
+      #print-area [style*="visibility:hidden"],
+      #print-area [style*="display: none"],
+      #print-area [style*="display:none"],
+      #print-area .hidden {
+        visibility: hidden !important;
+        display: none !important;
+      }
+      #print-area {
+        position: fixed !important;
+        inset: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        background: #ffffff !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        background-image: none !important;
+      }
+      #print-area > div {
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 100vw !important;
+        max-height: 100vh !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+      #cert-svg {
+        width: 100vw !important;
+        height: auto !important;
+        max-width: 100vw !important;
+        max-height: 100vh !important;
+        display: block !important;
+      }
     }
   
     /* === UI POLISH: ELEVATED BUTTONS, CARDS, TABS & MICRO-INTERACTIONS (ALL TIERS) === */
@@ -4171,22 +4222,52 @@
               <text x="224" y="96" font-family="Cinzel, Georgia, serif" font-size="25" font-weight="800" fill="#0B1F3A" letter-spacing="2.8">PRIME TECH</text>
               <text id="id-svg-subtitle" x="224" y="119" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700" fill="#7C5B18" letter-spacing="2">TECHNICAL INSTITUTE • OFFICIAL STAFF ID</text>
 
-              <!-- Honorable Role Pill -->
-              <rect id="id-svg-tier-pill" x="606" y="78" width="224" height="38" rx="19" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.4" />
-              <text id="id-svg-tier-text" x="718" y="102" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="900" fill="#071226" letter-spacing="1.6">HONORABLE OWNER</text>
+              <!-- Pro-Premium 4-Sided Ornate Role Emblem -->
+              <g id="id-svg-tier-emblem">
+                <!-- Outer Royal Double Frame -->
+                <rect x="600" y="73" width="236" height="48" rx="12" fill="none" stroke="#B48A34" stroke-width="1.4" />
+                <rect x="596" y="69" width="244" height="56" rx="14" fill="none" stroke="#0B1F3A" stroke-width="0.9" stroke-opacity="0.4" />
+                <!-- 4 Ornate Corner Brackets -->
+                <path d="M594,81 L594,69 L608,69" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
+                <path d="M842,81 L842,69 L828,69" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
+                <path d="M594,113 L594,125 L608,125" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
+                <path d="M842,113 L842,125 L828,125" fill="none" stroke="#9A7225" stroke-width="2" stroke-linecap="round" />
+                <!-- Top & Bottom Center Crest Diamonds -->
+                <polygon points="718,63 724,69 718,75 712,69" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
+                <polygon points="718,119 724,125 718,131 712,125" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
+                <!-- Left & Right Wing Diamonds -->
+                <polygon points="590,97 596,91 602,97 596,103" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
+                <polygon points="846,97 840,91 834,97 840,103" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.1" />
+                <!-- Main Metallic Badge -->
+                <rect id="id-svg-tier-pill" x="606" y="78" width="224" height="38" rx="9" fill="url(#id-gold-grad)" stroke="#0B1F3A" stroke-width="1.5" />
+                <!-- Inner Hairline Border + 4 Corner Jewels -->
+                <rect x="611" y="83" width="214" height="28" rx="6" fill="none" stroke="#0B1F3A" stroke-width="0.9" stroke-opacity="0.42" />
+                <circle cx="617" cy="89" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
+                <circle cx="819" cy="89" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
+                <circle cx="617" cy="105" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
+                <circle cx="819" cy="105" r="1.6" fill="#0B1F3A" fill-opacity="0.65" />
+                <!-- Crisp Side Accent Bars -->
+                <line x1="622" y1="97" x2="630" y2="97" stroke="#0B1F3A" stroke-width="1.3" stroke-opacity="0.55" />
+                <line x1="806" y1="97" x2="814" y2="97" stroke="#0B1F3A" stroke-width="1.3" stroke-opacity="0.55" />
+                <text id="id-svg-tier-text" x="718" y="101.5" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="12" font-weight="800" fill="#071226" letter-spacing="1.7">HONORABLE OWNER</text>
+              </g>
 
               <line x1="146" y1="142" x2="834" y2="142" stroke="#B48A34" stroke-width="1.4" stroke-opacity="0.7" />
 
               <!-- 4. Left Column: Framed Photo + Cardholder Signature -->
-              <rect id="id-svg-photo-frame" x="84" y="156" width="168" height="196" rx="16" fill="url(#id-gold-grad)" />
-              <rect x="88" y="160" width="160" height="188" rx="14" fill="#0B1F3A" />
-              <rect x="91" y="163" width="154" height="182" rx="12" fill="#E2E8F0" />
-              <image id="id-svg-photo" x="91" y="163" width="154" height="182" preserveAspectRatio="xMidYMid slice" clip-path="url(#id-photo-clip)" href="" />
+              <g id="id-svg-photo-group">
+                <rect id="id-svg-photo-frame" x="84" y="156" width="168" height="196" rx="16" fill="url(#id-gold-grad)" />
+                <rect x="88" y="160" width="160" height="188" rx="14" fill="#0B1F3A" />
+                <rect x="91" y="163" width="154" height="182" rx="12" fill="#E2E8F0" />
+                <image id="id-svg-photo" x="91" y="163" width="154" height="182" preserveAspectRatio="xMidYMid slice" clip-path="url(#id-photo-clip)" href="" />
+              </g>
 
-              <rect x="84" y="366" width="168" height="102" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#B48A34" stroke-width="1.6" />
-              <image id="id-svg-admin-sig" x="96" y="372" width="144" height="54" preserveAspectRatio="xMidYMid meet" href="" />
-              <line x1="98" y1="436" x2="238" y2="436" stroke="#0B1F3A" stroke-width="1.1" />
-              <text id="id-svg-left-sig-label" x="168" y="454" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800" fill="#0B1F3A" letter-spacing="0.8">OWNER SIGNATURE</text>
+              <g id="id-svg-left-sig-group">
+                <rect x="84" y="366" width="168" height="102" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#B48A34" stroke-width="1.6" />
+                <image id="id-svg-admin-sig" x="96" y="372" width="144" height="54" preserveAspectRatio="xMidYMid meet" href="" />
+                <line x1="98" y1="436" x2="238" y2="436" stroke="#0B1F3A" stroke-width="1.1" />
+                <text id="id-svg-left-sig-label" x="168" y="454" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800" fill="#0B1F3A" letter-spacing="0.8">OWNER SIGNATURE</text>
+              </g>
 
               <!-- 5. Center Column: Cardholder Name, Designation, 1. Serial Number & 2. ID Number -->
               <text id="id-svg-name" x="270" y="185" font-family="Plus Jakarta Sans, sans-serif" font-size="26" font-weight="800" fill="#0B1F3A">Admin Full Name</text>
@@ -4227,8 +4308,11 @@
               <text x="804" y="348" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="800" fill="#9A7228" letter-spacing="0.9">OFFICIAL VERIFY QR</text>
 
               <rect x="712" y="382" width="184" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#B48A34" stroke-width="1.6" />
-              <image id="id-svg-owner-sig" x="724" y="386" width="160" height="46" preserveAspectRatio="xMidYMid meet" href="" />
-              <text id="id-svg-owner-sig-fallback" x="804" y="424" text-anchor="middle" font-family="Great Vibes, cursive" font-size="28" fill="#0B1F3A">Director</text>
+              <image id="id-svg-owner-sig" x="724" y="386" width="160" height="46" preserveAspectRatio="xMidYMid meet" href="" style="display:none" />
+              <g id="id-svg-owner-sig-shehan" transform="translate(727.45, 389.72) scale(0.17031)" style="display:inline">
+              <path d="M227,19 L217,156 L220,221 L227,226 L239,215 L264,158 L283,139 L290,144 L302,198 L313,211 L335,214 L360,196 L374,216 L392,224 L416,224 L451,209 L468,193 L470,220 L479,226 L484,224 L516,158 L536,139 L545,148 L552,194 L565,211 L589,214 L607,202 L612,215 L628,226 L651,219 L673,195 L691,221 L712,221 L737,201 L738,221 L751,224 L776,161 L793,141 L802,148 L810,192 L826,211 L847,211 L856,206 L884,171 L880,162 L871,162 L846,195 L833,197 L824,184 L819,148 L811,130 L803,125 L785,127 L770,140 L758,161 L759,125 L748,122 L742,131 L740,164 L727,186 L708,205 L700,207 L692,198 L689,176 L694,150 L685,146 L678,150 L658,190 L641,207 L631,209 L624,203 L624,184 L639,158 L668,139 L699,136 L702,131 L699,125 L670,122 L640,135 L625,148 L607,179 L589,197 L579,200 L569,189 L556,132 L548,125 L535,123 L513,135 L488,176 L487,120 L496,20 L492,15 L483,15 L475,56 L470,167 L436,200 L419,207 L398,209 L382,202 L374,187 L375,181 L405,179 L429,161 L434,148 L432,133 L419,122 L399,122 L381,132 L367,148 L357,174 L335,197 L326,198 L319,193 L307,138 L290,123 L275,125 L260,137 L236,178 L234,114 L242,18 L231,15Z M415,138 L415,139 L417,141 L417,145 L415,147 L415,150 L412,153 L412,154 L411,155 L410,155 L410,156 L409,157 L408,157 L407,158 L407,159 L406,160 L404,160 L404,161 L403,162 L399,162 L396,165 L392,165 L390,167 L378,167 L377,166 L377,165 L379,163 L379,160 L380,159 L381,159 L382,158 L382,157 L384,155 L384,153 L396,141 L397,141 L399,139 L401,139 L402,138 L403,138 L405,136 L413,136Z M165,22 L162,22 L160,20 L154,20 L150,17 L140,17 L136,15 L105,17 L99,20 L85,22 L81,25 L71,27 L69,30 L61,32 L59,35 L56,35 L51,40 L46,42 L35,52 L25,65 L25,69 L22,73 L22,91 L25,95 L25,99 L28,101 L30,106 L46,119 L53,121 L55,124 L64,126 L67,129 L79,131 L83,134 L88,134 L90,136 L96,136 L99,139 L114,141 L117,144 L123,144 L125,146 L130,146 L134,149 L139,149 L155,156 L159,156 L161,159 L168,161 L180,173 L180,177 L182,180 L182,186 L180,189 L180,193 L177,195 L177,198 L167,211 L156,220 L134,232 L131,232 L128,235 L126,234 L123,237 L117,237 L113,240 L107,240 L104,242 L95,242 L88,245 L66,245 L58,242 L51,242 L48,239 L46,240 L34,231 L31,221 L27,215 L19,215 L15,220 L15,228 L17,230 L17,233 L20,238 L35,251 L38,251 L41,254 L45,254 L46,256 L52,256 L56,259 L70,260 L99,259 L104,256 L113,256 L115,254 L120,254 L124,251 L134,249 L137,246 L141,246 L148,241 L156,238 L160,234 L163,234 L169,228 L174,226 L187,213 L187,211 L194,202 L194,197 L197,194 L198,186 L197,173 L192,163 L176,147 L161,140 L158,140 L154,137 L150,137 L149,135 L143,135 L139,132 L127,130 L123,127 L116,127 L114,125 L107,125 L103,122 L89,120 L86,117 L81,117 L79,115 L75,115 L72,112 L67,112 L66,110 L63,110 L47,100 L39,91 L39,87 L37,85 L39,74 L50,59 L69,46 L77,44 L86,39 L90,39 L93,36 L98,37 L102,34 L112,34 L124,31 L151,34 L160,39 L163,39 L173,49 L180,51 L184,49 L187,44 L184,36 L171,25 L168,25Z" fill="#0B2454" fill-rule="evenodd" />
+            </g>
+              <text id="id-svg-owner-sig-fallback" x="804" y="424" text-anchor="middle" font-family="Great Vibes, cursive" font-size="28" fill="#0B1F3A" style="display:none">Director</text>
               <line x1="728" y1="439" x2="880" y2="439" stroke="#0B1F3A" stroke-width="1.1" />
               <text id="id-svg-right-sig-label" x="804" y="456" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="800" fill="#0B1F3A" letter-spacing="0.8">OWNER / AUTHORITY</text>
 
@@ -5122,6 +5206,71 @@
       function escapeHtml(s) {
         return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
       }
+      // Synchronous pure-JS SHA-256 hex digest (works offline & over HTTPS)
+      function sha256HexStr(input) {
+        const s = unescape(encodeURIComponent(String(input == null ? '' : input)));
+        const K = [
+          0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+          0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+          0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+          0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+          0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+          0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+          0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+          0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+        ];
+        const rr = (n, x) => (x >>> n) | (x << (32 - n));
+        let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+        const len = s.length;
+        const words = [];
+        for (let i = 0; i < len; i++) words[i >> 2] |= (s.charCodeAt(i) & 0xff) << (24 - (i % 4) * 8);
+        words[len >> 2] |= 0x80 << (24 - (len % 4) * 8);
+        const totalWords = (((len + 8) >> 6) + 1) << 4;
+        while (words.length < totalWords) words.push(0);
+        words[totalWords - 2] = Math.floor((len * 8) / 0x100000000);
+        words[totalWords - 1] = (len * 8) >>> 0;
+        const W = new Array(64);
+        for (let i = 0; i < totalWords; i += 16) {
+          for (let t = 0; t < 16; t++) W[t] = words[i + t] | 0;
+          for (let t = 16; t < 64; t++) {
+            const s0 = rr(7, W[t - 15]) ^ rr(18, W[t - 15]) ^ (W[t - 15] >>> 3);
+            const s1 = rr(17, W[t - 2]) ^ rr(19, W[t - 2]) ^ (W[t - 2] >>> 10);
+            W[t] = (W[t - 16] + s0 + W[t - 7] + s1) | 0;
+          }
+          let [a, b, c, d, e, f, g, h] = H;
+          for (let t = 0; t < 64; t++) {
+            const S1 = rr(6, e) ^ rr(11, e) ^ rr(25, e);
+            const ch = (e & f) ^ (~e & g);
+            const t1 = (h + S1 + ch + K[t] + W[t]) | 0;
+            const S0 = rr(2, a) ^ rr(13, a) ^ rr(22, a);
+            const maj = (a & b) ^ (a & c) ^ (b & c);
+            const t2 = (S0 + maj) | 0;
+            h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+          }
+          H = [(H[0]+a)|0,(H[1]+b)|0,(H[2]+c)|0,(H[3]+d)|0,(H[4]+e)|0,(H[5]+f)|0,(H[6]+g)|0,(H[7]+h)|0];
+        }
+        return H.map(v => (v >>> 0).toString(16).padStart(8, '0')).join('');
+      }
+
+      // Build sealed Staff/Owner ID Card token matching verifyStaffCardPayloadStrict()
+      function buildStaffCardToken(adm) {
+        if (!adm) return '';
+        const role = String(adm.role || 'admin').trim().toLowerCase();
+        const isOwner = role === 'owner';
+        const sObj = (typeof settings !== 'undefined' && settings) ? settings : {};
+        const payload = {
+          v: 1,
+          id: String(adm.id || (isOwner ? (sObj.ownerId || 'PT-OWNER-01') : '')).trim(),
+          role: isOwner ? 'owner' : role,
+          name: String(adm.name || '').trim(),
+          nid: String(adm.nid || '').trim(),
+          address: String(adm.address || '').trim(),
+          photoHash: String(adm.photoHash || sha256HexStr(adm.photo || '')),
+          nonce: String(adm.cardNonce || (isOwner ? (sObj.ownerCardNonce || 'OWNER-SEAL') : '')).trim()
+        };
+        return ptSealData(payload);
+      }
+
       const SETTINGS_KEY = 'primetech_portal_settings_v2';
 
       // Pure-JS SHA-256 (Works on file://, http://, and GitHub Pages https:// without exposing plaintext secrets)
@@ -5468,7 +5617,7 @@
       }
 
       /* __HOSTED_CONFIG_START__ */
-      const DEFAULT_CLOUD_CONFIG = {"baseUrl":"https://primetech-institute.github.io/","sbUrl":"https://kqptlnmpntzuiwrbtmhj.supabase.co","sbKey":"sb_publishable_HKYK8Oh2ZeFc2FJLxPUCMA_cJZcTM3P","showFeePublic":false,"requireLock":true,"adminTriggerCode":"verify.admin.com","adminPassHash":"ptkdf2$12000$579eb5eb9b65a2c0b747778cd9b80ae2$e75468132bf536d47320d657f0139613f8b5732c9d05a39be39fc15a7ec08178","adminGmail":"","ownerId":"PT-SHEHAN-01","ownerName":"Md. Shehan Khan","ownerDesignation":"Founder & Managing Director","ownerAddress":"Gazipur, Dhaka","ownerPhoto":"","ownerSignature":"","ownerIdCardImg":"","ownerIdCardPdf":"","ownerCardNonce":"OWNER-SEAL","ownerRemoved":false,"allowAdminsRemoveOwner":false,"subAdmins":[],"formerAdmins":[],"lastAdminSeq":0,"usedAdminIds":[],"usedAdminSerials":[],"welcomeDismissedMap":{},"correctionFee":500,"bkashNumber":"01700-000000","nagadNumber":"01800-000000","rocketNumber":"01900-000000","customAccounts":[],"recordedClasses":[],"driveSlots":[],"promoAds":[{"id":"PROMO-DEFAULT-1","title":"Prime Tech Technical Institute — Industrial Automation & Technical Training","badge":"Prime Tech Showcase","youtubeUrl":"https://www.youtube.com/watch?v=M7lc1UVf-VE","youtubeId":"M7lc1UVf-VE","active":true,"createdAt":1796997085589}],"ghRepo":"primetech-institute/primetech-institute.github.io","ghBranch":"main","ghPath":"index.html","ownerTokenVault":"__pt_ov1:7c548fd184128696:3e336441815b9713c3d02bd4958c4001:TsQbhb9b6rkHkM94bGMoMWnbod+Gt7LkHmJMQ5Fhd2AplNAMedYIRvDGs4FpRtfnLi+LjATnILHvmQINYphZzTqKrPQ8Rrp0DnKYloyc3KIPfUjRmYYYor7bqhTZj37m/fsqv77MvcnIHyKqzm0isOMHAWpozUJ/Ag09gM0q6wMjiNU11vCwRV4XSc+JO4QYdHLdzNgv6+UKYbkLaaePjsfL0R96JVEg1AYDVZ+o4tqA1zBPGneGGp300N+yGtNyBnELeUDlDI9vvj72ZOksLq0SI8cVNmEih+TCA8garF7ahfqUan+qKjyafKtDvrqE4wiWwAVLADoI0Fb8PA=="};
+      const DEFAULT_CLOUD_CONFIG = {"baseUrl":"https://primetech-institute.github.io/","sbUrl":"https://kqptlnmpntzuiwrbtmhj.supabase.co","sbKey":"sb_publishable_HKYK8Oh2ZeFc2FJLxPUCMA_cJZcTM3P","showFeePublic":false,"requireLock":true,"adminTriggerCode":"verify.admin.com","adminPassHash":"ptkdf2$12000$579eb5eb9b65a2c0b747778cd9b80ae2$e75468132bf536d47320d657f0139613f8b5732c9d05a39be39fc15a7ec08178","adminGmail":"","ownerId":"PT-SHEHAN-01","ownerName":"Md. Shehan Khan","ownerDesignation":"Founder & Managing Director","ownerAddress":"Gazipur, Dhaka","ownerPhoto":"","ownerSignature":"","ownerIdCardImg":"","ownerIdCardPdf":"","ownerCardNonce":"OWNER-SEAL","ownerRemoved":false,"allowAdminsRemoveOwner":false,"subAdmins":[],"formerAdmins":[],"lastAdminSeq":0,"usedAdminIds":[],"usedAdminSerials":[],"welcomeDismissedMap":{},"correctionFee":500,"bkashNumber":"01700-000000","nagadNumber":"01800-000000","rocketNumber":"01900-000000","customAccounts":[],"recordedClasses":[],"driveSlots":[],"promoAds":[{"id":"PROMO-DEFAULT-1","title":"Prime Tech Technical Institute — Industrial Automation & Technical Training","badge":"Prime Tech Showcase","youtubeUrl":"https://www.youtube.com/watch?v=M7lc1UVf-VE","youtubeId":"M7lc1UVf-VE","active":true,"createdAt":1796997085589}],"ghRepo":"primetech-institute/primetech-institute.github.io","ghBranch":"main","ghPath":"index.html","ownerTokenVault":"__pt_ov1:c055da5081838895:4224c7eaa80aea07dbe4b1b65b414a51:dIitgj89EL6FwMPajmdZ5DNKzMbFqO17FS1zSE+3Y39vRq05DvS1kAqLCxetobujeDjN7oKTAfYGIna4eefkdA87FcR/TNt7Vbki1uz/FlzsdmaPbgio7CUUVyQQbGTfCaV/vztEkCnRmqUxQzKrPstfGQLkD3DUU7LtmF/Lhi/5rxMAUDw5+rpr70FHBHLnTuf/N4g7U99A1wL9tLxmXj9wpvSsF5MHlcQfSeaDGXkdzBHVcEMFiwjVN2Ju916OfSVIvefRaPSvq5MmKRU6mNZoQm7888PjK7gaBT+GMtzHOpFXT911icpbHZy5LwSmXXkJmLVztf7cCAWHZg=="};
       /* __HOSTED_CONFIG_END__ */
       let settings = Object.assign({}, DEFAULT_CLOUD_CONFIG);
 
@@ -6139,8 +6288,8 @@
       const DEFAULT_SITE_CONTENT = {"about":{"who":"Prime Tech is a specialized technical training institute dedicated to practical electrical engineering, industrial automation, and modern engineering software skills.","work":"We deliver hands-on training in PLC programming, VFD & motor control, AutoCAD electrical design, substation engineering, and real-world project assessments with QR-verified certification.","goal":"Our mission is to bridge the gap between academic theory and industrial practice, empowering students to build job-ready technical careers."},"courses":[{"id":"crs_1","title":"Industrial Automation & PLC Programming","topics":["PLC Ladder Logic & Wiring","VFD (Variable Frequency Drive) Control","HMI & SCADA Interfacing","Motor Control & Relay Logic","Industrial Sensor Integration"],"pdfs":[{"title":"Automation & PLC Module Syllabus","pdf":null}]},{"id":"crs_2","title":"Electrical Installation & Substation Design","topics":["Single & Three-Phase Wiring","Substation Layout & Switchgear","Transformer & Busbar Protection","AutoCAD Electrical Drawing","Power Factor & Load Calculation"],"pdfs":[{"title":"Electrical & Substation Module Syllabus","pdf":null}]}]};
       /* __ENCRYPTED_VAULT_END__ */
       /* __FULL_BACKUP_START__ */
-      window.__PRIMETECH_FULL_BACKUP__ = "__pt_v2:993c819e5c5ccd9e:b8786f7aa2e85fb27978ced102b9b474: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";
-      window.__PT_ACTIVE_RELEASE_TS__ = 1797013765918;
+      window.__PRIMETECH_FULL_BACKUP__ = "__pt_v2:3d7f7470bd5fcccd:fe4ba1975b77376608c2c41453fe681f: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";
+      window.__PT_ACTIVE_RELEASE_TS__ = 1797701749770;
       /* __FULL_BACKUP_END__ */
 
       const SITE_CONTENT_KEY = 'primetech_site_content_v1';
@@ -7332,28 +7481,13 @@
         const photoEl = q('id-svg-photo');
         if (photoEl) photoEl.setAttribute('href', stu.photo || makeAvatarSvg(stu.name || 'Student'));
 
-        // Left Signature: Student Signature / Cursive Name
+        // Student ID Card: Remove Student Signature box & center student photo nicely
+        const leftSigGroup = q('id-svg-left-sig-group');
+        if (leftSigGroup) leftSigGroup.style.display = 'none';
         const leftSigImg = q('id-svg-admin-sig');
-        if (leftSigImg) {
-          if (stu.signature) {
-            leftSigImg.setAttribute('href', stu.signature);
-            leftSigImg.style.display = 'inline';
-          } else {
-            leftSigImg.setAttribute('href', '');
-            leftSigImg.style.display = 'none';
-            const ns = 'http://www.w3.org/2000/svg';
-            const stuSigTxt = document.createElementNS(ns, 'text');
-            stuSigTxt.setAttribute('x', '168');
-            stuSigTxt.setAttribute('y', '414');
-            stuSigTxt.setAttribute('text-anchor', 'middle');
-            stuSigTxt.setAttribute('font-family', 'Great Vibes, cursive');
-            stuSigTxt.setAttribute('font-size', '24');
-            stuSigTxt.setAttribute('fill', '#0B1F3A');
-            stuSigTxt.textContent = (stu.name || 'Student').split(' ').slice(0, 2).join(' ');
-            leftSigImg.parentNode.insertBefore(stuSigTxt, leftSigImg.nextSibling);
-          }
-        }
-        setTxt('id-svg-left-sig-label', 'STUDENT SIGNATURE');
+        if (leftSigImg) { leftSigImg.setAttribute('href', ''); leftSigImg.style.display = 'none'; }
+        const stuPhotoGroup = q('id-svg-photo-group');
+        if (stuPhotoGroup) stuPhotoGroup.setAttribute('transform', 'translate(0, 58)');
 
         // Right Signature: Director Signature
         const certUploadedSig = (typeof state !== 'undefined' && (state.dirUploadDataUrl || state.uploadedSigDataUrl))
@@ -7362,13 +7496,10 @@
         const effectiveDirectorSig = settings.ownerSignature || certUploadedSig || '';
         const dirSigEl = q('id-svg-owner-sig');
         const dirSigFallback = q('id-svg-owner-sig-fallback');
-        if (effectiveDirectorSig) {
-          if (dirSigEl) { dirSigEl.setAttribute('href', effectiveDirectorSig); dirSigEl.style.display = 'inline'; }
-          if (dirSigFallback) dirSigFallback.style.display = 'none';
-        } else {
-          if (dirSigEl) { dirSigEl.setAttribute('href', ''); dirSigEl.style.display = 'none'; }
-          if (dirSigFallback) { dirSigFallback.textContent = settings.ownerName || 'Director'; dirSigFallback.style.display = 'inline'; }
-        }
+        const dirSigShehan = q('id-svg-owner-sig-shehan');
+        if (dirSigEl) { dirSigEl.setAttribute('href', ''); dirSigEl.style.display = 'none'; }
+        if (dirSigFallback) dirSigFallback.style.display = 'none';
+        if (dirSigShehan) dirSigShehan.style.display = 'inline';
         setTxt('id-svg-right-sig-label', 'DIRECTOR SIGNATURE');
 
         // Student Verification QR Code
@@ -13306,20 +13437,21 @@
           : '';
         const effectiveOwnerSig = settings.ownerSignature || certUploadedSig || '';
 
+        const ownerPhotoGroup = document.getElementById('id-svg-photo-group');
+        if (ownerPhotoGroup) ownerPhotoGroup.removeAttribute('transform');
+        const ownerLeftSigGroup = document.getElementById('id-svg-left-sig-group');
+        if (ownerLeftSigGroup) ownerLeftSigGroup.style.display = 'inline';
         const photoEl = document.getElementById('id-svg-photo');
         if (photoEl) photoEl.setAttribute('href', idStudioState.photo || makeAvatarSvg(idStudioState.name || 'Admin'));
         const sigEl = document.getElementById('id-svg-admin-sig');
-        if (sigEl) sigEl.setAttribute('href', isOwnerCard ? (effectiveOwnerSig || idStudioState.signature || '') : (idStudioState.signature || ''));
+        if (sigEl) { sigEl.setAttribute('href', isOwnerCard ? (effectiveOwnerSig || idStudioState.signature || '') : (idStudioState.signature || '')); sigEl.style.display = 'inline'; }
         setTxt('id-svg-left-sig-label', isOwnerCard ? 'OWNER SIGNATURE' : 'ADMIN SIGNATURE');
         const ownerSigEl = document.getElementById('id-svg-owner-sig');
         const ownerSigFallback = document.getElementById('id-svg-owner-sig-fallback');
-        if (effectiveOwnerSig) {
-          if (ownerSigEl) { ownerSigEl.setAttribute('href', effectiveOwnerSig); ownerSigEl.style.display = 'inline'; }
-          if (ownerSigFallback) ownerSigFallback.style.display = 'none';
-        } else {
-          if (ownerSigEl) { ownerSigEl.setAttribute('href', ''); ownerSigEl.style.display = 'none'; }
-          if (ownerSigFallback) { ownerSigFallback.textContent = settings.ownerName || 'Director'; ownerSigFallback.style.display = 'inline'; }
-        }
+        const ownerSigShehan = document.getElementById('id-svg-owner-sig-shehan');
+        if (ownerSigEl) { ownerSigEl.setAttribute('href', ''); ownerSigEl.style.display = 'none'; }
+        if (ownerSigFallback) ownerSigFallback.style.display = 'none';
+        if (ownerSigShehan) ownerSigShehan.style.display = 'inline';
 
         const qrGroup = document.getElementById('id-svg-qr-group');
         if (qrGroup) {
